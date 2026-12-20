@@ -1,5 +1,5 @@
 ## Current authorized page structure
-Six independent static English pages: index.html, services/index.html, portfolio/index.html, about/index.html, contact/index.html, faq/index.html. Shared assets use relative paths; no build required. Historical homepage hashes redirect to the corresponding real HTML pages; do not reintroduce fake JavaScript routing. Preserve every original visible word/design except owner-authorized phone +212669840756, Bossdawg JPG replacement and navigation destinations. French translations are incomplete: preserve runtime switching but do not publish incomplete French URLs.
+Six independent static English pages: index.html, services/index.html, portfolio/index.html, about/index.html, contact/index.html, faq/index.html. Shared assets use relative paths; no build required. Historical homepage hashes redirect to the corresponding real HTML pages; do not reintroduce fake JavaScript routing. Preserve every original visible word/design except owner-authorized phone +212679220767, Bossdawg JPG replacement and navigation destinations. French translations are incomplete: preserve runtime switching but do not publish incomplete French URLs.
 
 # Voniweb Agency repository guidance
 
